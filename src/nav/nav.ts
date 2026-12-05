@@ -1,8 +1,8 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '../../node_modules/@angular/router/types/_router_module-chunk';
+import { RouterModule } from '@angular/router';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterModule],
   selector: 'app-nav',
   styleUrl: './nav.css',
   templateUrl: './nav.html',
